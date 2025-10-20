@@ -1,0 +1,8 @@
+{
+  "name": "wtfc-realtime-bridge",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "ws": "^8.18.0" },
+  "engines": { "node": ">=18" },
+  "start": "node server.js"
+}
